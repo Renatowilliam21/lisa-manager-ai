@@ -1,0 +1,3 @@
+# Privacidade e governança
+
+Antes do piloto: aprovação institucional, inventário de dados, base legal e aviso aos integrantes, retenção, canal de correção, autorização de repositórios, avaliação de provedores e transferência de dados. Acesso mínimo por projeto, anexos privados, logs sanitizados, backups protegidos. Sem monitoramento pessoal, rankings ou decisões automáticas de bolsa. Coordenador aprova entregas, prazos e redistribuição. IA sugere; backend valida. Incidentes: suspender integração afetada, preservar registros necessários e comunicar responsáveis institucionais conforme procedimento aplicável.

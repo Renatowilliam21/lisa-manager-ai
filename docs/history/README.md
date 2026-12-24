@@ -1,0 +1,2 @@
+# Histórico da baseline
+A pasta v0.1.0 preserva byte a byte os 28 arquivos extraídos do ZIP original. Não é uma instrução de implantação vigente. SHA-256 do ZIP de origem: `e546ddaf04d851f5eaae772c8cd6a4b8b05c5608f28192119275a528437032f6`. O arquivo de origem não foi modificado. A v0.2.0 substitui a arquitetura, mas mantém os identificadores RF001–120, RNF001–040, RN001–025, UC01–25, CT001–025 e BL001–120.
