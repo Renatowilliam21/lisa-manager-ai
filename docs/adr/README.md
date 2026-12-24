@@ -10,3 +10,4 @@
 - [ADR-008 — MySQL e Prisma](ADR-008.md)
 - [ADR-009 — Separar domínio e IA](ADR-009.md)
 - [ADR-010 — Rastreabilidade acadêmica e científica](ADR-010.md)
+- [ADR-011 — Integração seletiva do Understory ao LISA Evidence Engine](ADR-011.md)
